@@ -21,7 +21,7 @@
     "xiaomi_monthly_id": "novaaura_vip_monthly",
     "xiaomi_lifetime_id": "novaaura_vip_lifetime"
   },
-  "free_vip_all": truea,
+  "free_vip_all": true,
   "external_vip_url": "",
   "vip_direct_mode": "auto",
   "ads_enabled": true,
