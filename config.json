@@ -6,13 +6,13 @@
   "force_update": false,
   "force_update_min_version": 1,
   "update_url": "https://play.google.com/store/apps/details?id=com.smartqr.livewallpaper",
-  "maintenance_mode": true,
+  "maintenance_mode": false,
   "maintenance_message": "نقوم بأجراء بعض التعديلات",
-  "announcement": "",
-  "announcement_title": "",
+  "announcement": "تم التحديث أونلاين بنجاح — قراءة الإعدادات عن بُعد تعمل (2026-12-15)",
+  "announcement_title": "اختبار الاتصال المباشر",
   "announcement_type": "info",
   "announcement_action_url": "",
-  "show_announcement": false,
+  "show_announcement": true,
   "store_products": {
     "google_play_monthly_id": "novaaura_vip_monthly",
     "google_play_lifetime_id": "novaaura_vip_lifetime",
@@ -44,7 +44,7 @@
     "ad_unit_id": "ca-app-pub-8484694874301344/8275103425"
   },
   "ad_settings": {
-    "rewarded_ad_unit_id": "ca-app-pub-8484694874301344/8275103425",
+    "rewarded_ad_unit_id": "ca-app-pub-3227121835543906/2427777118",
     "banner_ad_unit_id": "ca-app-pub-8484694874301344/8275103425"
   },
   "huawei_ads": {
